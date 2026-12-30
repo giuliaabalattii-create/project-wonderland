@@ -7,6 +7,66 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <h1>Project Wonderland</h1>
+        <header>
+            <h1><img src="assets/logo.svg" alt="Project Wonderland"></h1> <!--to be added in the future-->
+            <input class="project-name" type="text" value="Sample project" aria-label="Project name" readonly>
+        
+            <div class="modes">
+                <button type="button" aria-pressed="true">View</button>
+                <button type="button" aria-pressed="false">Build</button>
+            </div>
+
+            <div class="actions">
+                <button type="button">List</button>
+                <button type="button">Names</button>
+                <button type="button" disabled>Undo</button>
+                <button type="button">Project</button>
+            </div>
+        </header>
+
+        <main>
+
+            <button class="next-task" type="button">
+                <span class="next-label">Next task</span>
+                Draw 3 covers
+            </button>
+
+            <section id="brief">
+                <h2>Brief</h2>
+                    <ul class="items">
+                        <li><button type="button" class="item picture">Client goal</button></li>
+                        <li><button type="button" class="item note">What they said</button></li>
+                    </ul>
+            </section>
+
+            <section id="sketches">
+                <h2>Sketches</h2>
+            </section>
+
+            <section id="tests">
+             <h2>Tests</h2>
+            </section>
+
+            <section id="delivery">
+                <h2>Delivery</h2>
+            </section>
+
+            <section id="tasks">
+                <h2>Tasks</h2>
+                <ul class="items">
+                    <li><button type="button" class="item task">Draw 3 covers</button></li>
+                    <li><button type="button" class="item task">Print a test</button></li>
+                </ul>
+            </section>
+
+            <section id="references">
+                <h2>References</h2>
+            </section>
+
+            <section id="idea-parking">
+                <h2>Idea Parking</h2>
+            </section>
+        </main>
+
     </body>
 </html>
